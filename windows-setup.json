@@ -1,10 +1,10 @@
 {
   "app": "wifidesk",
   "platform": "windows",
-  "version": "14.7",
-  "build": 147,
+  "version": "14.8",
+  "build": 148,
   "installer": {
-    "url": "https://github.com/pk72826143/wifidesk-releases/releases/download/windows-14.7/WiFiDesk-Setup-14.7.exe",
-    "sha256": "1b9ff9ee7a3c612494f49d5bc60c0c4a4d8f26fdd148ec6d58ccc19d1b0581f4"
+    "url": "https://github.com/pk72826143/wifidesk-releases/releases/download/windows-14.8/WiFiDesk-Setup-14.8.exe",
+    "sha256": "0b872fb12221f9bc6a5769d5a47c30ac3ee37bd828566b5df8ccdf332f30e36d"
   }
 }
