@@ -1,15 +1,15 @@
 {
   "app": "wifidesk",
   "android": {
-    "version": "10.7",
-    "build": 109,
-    "url": "https://github.com/pk72826143/wifidesk-releases/releases/download/android-10.7/WiFiDesk-Sync-10.7.apk",
-    "sha256": "2108b824d5e6ed9a7e34d0ebf54e8cd2582632708c1b43fc0b857c7ae2c2ba9f"
+    "version": "10.8",
+    "build": 110,
+    "url": "https://github.com/pk72826143/wifidesk-releases/releases/download/android-10.8/WiFiDesk-Sync-10.8.apk",
+    "sha256": "eaec7d2b77073a657f843863932e501e494e4e9da15a0cf98acf829b1d27e0c5"
   },
   "androidLibVlc": {
-    "version": "10.7",
-    "build": 109,
-    "url": "https://github.com/pk72826143/wifidesk-releases/releases/download/android-10.7/WiFiDesk-Sync-10.7-LibVLC.apk",
-    "sha256": "c8fbd1b8c43ef89bd4a8cbaad246bbc8b9ed252f81337141f32e72d6127ab1a0"
+    "version": "10.8",
+    "build": 110,
+    "url": "https://github.com/pk72826143/wifidesk-releases/releases/download/android-10.8/WiFiDesk-Sync-10.8-LibVLC.apk",
+    "sha256": "0a4bd5ae9b60b82542f8f69dceb6d16fdcd8640a7f6a8968ac921354934f6a9a"
   }
 }
