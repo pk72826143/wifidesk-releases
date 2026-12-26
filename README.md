@@ -6,7 +6,7 @@ Official signed Windows and Android release downloads and in-app update manifest
 
 | Platform | Current version | Release |
 | --- | --- | --- |
-| Windows | 15.3 | [Installer and update ZIP](https://github.com/pk72826143/wifidesk-releases/releases/tag/windows-15.3) |
+| Windows | 15.4 | [Installer and update ZIP](https://github.com/pk72826143/wifidesk-releases/releases/tag/windows-15.4) |
 | Android | 10.7 | [Standard and LibVLC APKs](https://github.com/pk72826143/wifidesk-releases/releases/tag/android-10.7) |
 
 ## In-app updates
