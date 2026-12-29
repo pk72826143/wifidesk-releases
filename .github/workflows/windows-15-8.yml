@@ -1,0 +1,35 @@
+name: Publish WiFiDesk Windows 15.8
+on:
+  push:
+    branches: [publish-windows-15.8-158]
+    paths: [.github/workflows/windows-15-8.yml]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: windows-latest
+    timeout-minutes: 12
+    steps:
+      - name: Verify WiFiDesk 15.8 update and publisher
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: pk72826143/wifidesk-releases
+        run: |
+          $ErrorActionPreference = "Stop"
+          $file = 'WiFiDesk-Windows-15.8-Update.zip'
+          $hash = 'acd8a0e3a4958851f2e8fead64b8cbd51c262ed4ac8147c738c251e32d54b5e6'
+          $bytes = gh api "repos/$env:GH_REPO/git/blobs/9236452a646579d19ae66ef8950e63aee78c020a" --jq .content
+          if ($LASTEXITCODE) { throw "Blob fetch failed" }
+          [IO.File]::WriteAllBytes((Join-Path $PWD $file), [Convert]::FromBase64String(($bytes -join '')))
+          if ((Get-FileHash $file).Hash -ne $hash) {throw "Invalid package"}
+          Expand-Archive $file -DestinationPath check
+          $signature = Get-AuthenticodeSignature .\check\WiFiDesk.exe
+          if ($signature.SignerCertificate.GetCertHashString([Security.Cryptography.HashAlgorithmName]::SHA256) -ne 'E6D76F1EA47D78F076E99A975761E9AFEDCF1A503B354BACD9BDE23D66FE7443') {throw "Wrong publisher"}
+          if ($signature.Status -notin @('Valid','NotTrusted') -and !($signature.Status -eq 'UnknownError' -and $signature.StatusMessage -match 'root certificate|trust provider|not trusted')) {throw "Invalid signature"}
+          Write-Output "Publisher matched. Windows signature status $($signature.Status)"
+          gh release create windows-15.8 $file --target main --latest=false --title 'WiFiDesk Windows 15.8' --notes 'In-app update for existing installations. Large Drive and private chat uploads begin with a 1 MiB block. Reduced private attachment preparation work. Automated checks used simulated accounts. Live transfer speeds remain unverified.'
+          if ($LASTEXITCODE) {throw "Release failed"}
+          curl.exe -fsSL --retry 4 --retry-all-errors "https://github.com/$env:GH_REPO/releases/download/windows-15.8/$file" -o downloaded.zip
+          if ($LASTEXITCODE -or (Get-FileHash downloaded.zip).Hash -ne $hash) {throw "Download failed verification"}
+          Write-Output "Public download verified $hash"
