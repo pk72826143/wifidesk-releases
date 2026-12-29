@@ -1,0 +1,37 @@
+name: Publish Android 10.9
+on:
+  push:
+    branches: [publish-android-10.9-111]
+    paths: [.github/workflows/android-10-9.yml]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Verify signed packages and publish Android 10.9
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: pk72826143/wifidesk-releases
+        run: |
+          set -euo pipefail
+          blob() {
+            gh api "repos/$GH_REPO/git/blobs/$1" --jq .content | base64 -d
+          }
+          blob 87e4c47d8d2a6ae01df293efd042d75161917d25 > WiFiDesk-Sync-10.9.apk
+          for sha in 40d3ac25e9d3bdc35f92e6ff1b928f57e54f89d2 96d80c83c1b65b2bd02ceea42280d1a1a9938528 ff587775314039a7487ecf86da7981273e431d59; do
+            blob "$sha" >> WiFiDesk-Sync-10.9-LibVLC.apk
+          done
+          echo '0b565b25114dbd589f34d2e9b5840de1d56a8e3c02145a2122d0206e69ea2a20  WiFiDesk-Sync-10.9.apk' > hashes
+          echo '578d90e9c9c6b831b73d5acaf5174e5347773dcb15d13fa98ad8de863fff3322  WiFiDesk-Sync-10.9-LibVLC.apk' >> hashes
+          sha256sum -c hashes
+          if ! gh release view android-10.9 >/dev/null 2>&1; then
+            gh release create android-10.9 *.apk --target main --latest=false --title 'WiFiDesk Android 10.9' --notes 'Large Google Drive uploads start with a smaller first block. Standard and LibVLC, build 111. Package and signature checks passed. Device performance is unverified.'
+          fi
+          mkdir downloaded
+          cd downloaded
+          for apk in ../*.apk; do
+            curl -fsSL --retry 4 --retry-all-errors "https://github.com/$GH_REPO/releases/download/android-10.9/${apk##*/}" -o "${apk##*/}"
+          done
+          sha256sum -c ../hashes
