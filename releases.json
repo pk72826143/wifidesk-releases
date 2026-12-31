@@ -1,9 +1,9 @@
 {
   "app": "wifidesk",
   "windows": {
-    "version": "15.8",
-    "build": 158,
-    "url": "https://github.com/pk72826143/wifidesk-releases/releases/download/windows-15.8/WiFiDesk-Windows-15.8-Update.zip",
-    "sha256": "acd8a0e3a4958851f2e8fead64b8cbd51c262ed4ac8147c738c251e32d54b5e6"
+    "version": "15.9",
+    "build": 159,
+    "url": "https://github.com/pk72826143/wifidesk-releases/releases/download/windows-15.9/WiFiDesk-Windows-15.9-Update.zip",
+    "sha256": "0794ecbc44cc54bd903a3ece2e606def8d8ddcd1ee2a1f21ecbb9c170a4dbf8e"
   }
 }
