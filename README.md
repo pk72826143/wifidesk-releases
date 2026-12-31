@@ -6,8 +6,10 @@ Official signed Windows and Android release downloads and in-app update manifest
 
 | Platform | Current version | Release |
 | --- | --- | --- |
-| Windows | 15.5 | [Installer and update ZIP](https://github.com/pk72826143/wifidesk-releases/releases/tag/windows-15.5) |
-| Android | 10.8 | [Standard and LibVLC APKs](https://github.com/pk72826143/wifidesk-releases/releases/tag/android-10.8) |
+| Windows | 15.9 | [Signed update ZIP](https://github.com/pk72826143/wifidesk-releases/releases/tag/windows-15.9) |
+| Android | 10.9 | [Standard and LibVLC APKs](https://github.com/pk72826143/wifidesk-releases/releases/tag/android-10.9) |
+
+For a fresh Windows installation, use the existing [signed 15.5 installer](https://github.com/pk72826143/wifidesk-releases/releases/tag/windows-15.5), then check for updates. Windows 15.9 is an update ZIP for existing installations.
 
 ## In-app updates
 
