@@ -1,15 +1,15 @@
 # WiFiDesk releases
 
-Official signed Windows and Android release downloads and in-app update manifests. The Windows [16.8 build source](https://github.com/pk72826143/wifidesk-releases/releases/download/windows-16.8/WiFiDesk-Windows-16.8-Source.zip) includes recovered UI code and uses the signed 16.7 distribution as a binary dependency. The original native core source is unavailable.
+Official signed Windows and Android release downloads and in-app update manifests. The Windows [16.9 build source](https://github.com/pk72826143/wifidesk-releases/releases/download/windows-16.9/WiFiDesk-Windows-16.9-Source.zip) includes recovered UI code and uses the signed 16.8 distribution as a binary dependency. The original native core source is unavailable.
 
 ## Download
 
 | Platform | Current version | Release |
 | --- | --- | --- |
-| Windows | 16.8 | [Signed update ZIP](https://github.com/pk72826143/wifidesk-releases/releases/tag/windows-16.8) |
+| Windows | 16.9 | [Signed update ZIP](https://github.com/pk72826143/wifidesk-releases/releases/tag/windows-16.9) |
 | Android | 10.9 | [Standard and LibVLC APKs](https://github.com/pk72826143/wifidesk-releases/releases/tag/android-10.9) |
 
-For a fresh Windows installation, use the existing [signed 15.5 installer](https://github.com/pk72826143/wifidesk-releases/releases/tag/windows-15.5), then check for updates. Windows 16.8 is an update ZIP for existing installations.
+For a fresh installation or startup recovery, use the [signed Windows 16.9 installer](https://github.com/pk72826143/wifidesk-releases/releases/download/windows-16.9/WiFiDesk-Setup-16.9.exe). Close existing WiFiDesk windows before running setup. The update ZIP is also available for existing installations. Matching [installer source](https://github.com/pk72826143/wifidesk-releases/releases/download/windows-16.9/WiFiDesk-Windows-16.9-Installer-Source.zip) is attached to the release.
 
 ## In-app updates
 
