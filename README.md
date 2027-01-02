@@ -1,15 +1,15 @@
 # WiFiDesk releases
 
-Official signed Windows and Android release downloads and in-app update manifests. The Windows [16.5 build source](https://github.com/pk72826143/wifidesk-releases/releases/download/windows-16.5/WiFiDesk-Windows-16.5-Source.zip) includes recovered UI code and uses the signed 16.4 distribution as a binary dependency. The original native core source is unavailable.
+Official signed Windows and Android release downloads and in-app update manifests. The Windows [16.6 build source](https://github.com/pk72826143/wifidesk-releases/releases/download/windows-16.6/WiFiDesk-Windows-16.6-Source.zip) includes recovered UI code and uses the signed 16.5 distribution as a binary dependency. The original native core source is unavailable.
 
 ## Download
 
 | Platform | Current version | Release |
 | --- | --- | --- |
-| Windows | 16.5 | [Signed update ZIP](https://github.com/pk72826143/wifidesk-releases/releases/tag/windows-16.5) |
+| Windows | 16.6 | [Signed update ZIP](https://github.com/pk72826143/wifidesk-releases/releases/tag/windows-16.6) |
 | Android | 10.9 | [Standard and LibVLC APKs](https://github.com/pk72826143/wifidesk-releases/releases/tag/android-10.9) |
 
-For a fresh Windows installation, use the existing [signed 15.5 installer](https://github.com/pk72826143/wifidesk-releases/releases/tag/windows-15.5), then check for updates. Windows 16.5 is an update ZIP for existing installations.
+For a fresh Windows installation, use the existing [signed 15.5 installer](https://github.com/pk72826143/wifidesk-releases/releases/tag/windows-15.5), then check for updates. Windows 16.6 is an update ZIP for existing installations.
 
 ## In-app updates
 
