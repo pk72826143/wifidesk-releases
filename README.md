@@ -1,15 +1,15 @@
 # WiFiDesk releases
 
-Official signed Windows and Android release downloads and in-app update manifests. This is a release-only repository, not the application source.
+Official signed Windows and Android release downloads and in-app update manifests. The Windows [16.4 build source](https://github.com/pk72826143/wifidesk-releases/releases/download/windows-16.4/WiFiDesk-Windows-16.4-Source.zip) includes recovered UI code and uses the signed 16.3 distribution as a binary dependency. The original native core source is unavailable.
 
 ## Download
 
 | Platform | Current version | Release |
 | --- | --- | --- |
-| Windows | 16.3 | [Signed update ZIP](https://github.com/pk72826143/wifidesk-releases/releases/tag/windows-16.3) |
+| Windows | 16.4 | [Signed update ZIP](https://github.com/pk72826143/wifidesk-releases/releases/tag/windows-16.4) |
 | Android | 10.9 | [Standard and LibVLC APKs](https://github.com/pk72826143/wifidesk-releases/releases/tag/android-10.9) |
 
-For a fresh Windows installation, use the existing [signed 15.5 installer](https://github.com/pk72826143/wifidesk-releases/releases/tag/windows-15.5), then check for updates. Windows 16.3 is an update ZIP for existing installations.
+For a fresh Windows installation, use the existing [signed 15.5 installer](https://github.com/pk72826143/wifidesk-releases/releases/tag/windows-15.5), then check for updates. Windows 16.4 is an update ZIP for existing installations.
 
 ## In-app updates
 
@@ -17,4 +17,4 @@ Windows: **Settings → Check for updates**. Android: **More → Check for updat
 
 Stable manifests: [Windows](releases.json), [Windows installer](windows-setup.json), [Android](android-2026.json). The release-specific asset URLs are version-pinned; do not use the generic latest-release link for automatic platform updates.
 
-Release archives and manifests do not include private signing credentials or private source code.
+The source asset is separate from the in-app update. Private signing credentials are excluded.
