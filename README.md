@@ -1,15 +1,21 @@
 # WiFiDesk releases
 
-Official signed Windows and Android release downloads and in-app update manifests. The Windows [17.0 build source](https://github.com/pk72826143/wifidesk-releases/releases/download/windows-17.0/WiFiDesk-Windows-17.0-Source.zip) includes recovered UI code and uses pinned signed 16.8 and 16.9 distributions for the native core and legacy renderer. The original native core source is unavailable.
-
 ## Download
 
-| Platform | Current version | Release |
-| --- | --- | --- |
-| Windows | 17.0 | [Signed update ZIP](https://github.com/pk72826143/wifidesk-releases/releases/tag/windows-17.0) |
-| Android | 10.9 | [Standard and LibVLC APKs](https://github.com/pk72826143/wifidesk-releases/releases/tag/android-10.9) |
+| Platform | Current version | Direct download | Release notes |
+| --- | --- | --- | --- |
+| Windows | **17.3** | [Download installer (.exe)](https://github.com/pk72826143/wifidesk-releases/releases/download/windows-17.3/WiFiDesk-Setup-17.3.exe) · [Update ZIP](https://github.com/pk72826143/wifidesk-releases/releases/download/windows-17.3/WiFiDesk-Windows-17.3-Update.zip) | [Windows 17.3](https://github.com/pk72826143/wifidesk-releases/releases/tag/windows-17.3) |
+| Android | **11.2** | [Download APK](https://github.com/pk72826143/wifidesk-releases/releases/download/android-11.2/WiFiDesk-Sync-11.2.apk) · [LibVLC APK](https://github.com/pk72826143/wifidesk-releases/releases/download/android-11.2/WiFiDesk-Sync-11.2-LibVLC.apk) | [Android 11.2](https://github.com/pk72826143/wifidesk-releases/releases/tag/android-11.2) |
 
-For a fresh installation or startup recovery, use the [signed Windows 17.0 installer](https://github.com/pk72826143/wifidesk-releases/releases/download/windows-17.0/WiFiDesk-Setup-17.0.exe). Close existing WiFiDesk windows before running setup. The update ZIP is also available for existing installations. Matching [installer source](https://github.com/pk72826143/wifidesk-releases/releases/download/windows-17.0/WiFiDesk-Windows-17.0-Installer-Source.zip) is attached to the release.
+For a fresh Windows installation or startup recovery, close WiFiDesk and run the EXE installer. The update ZIP is for existing installations.
+
+On Android, choose the standard APK unless you use the LibVLC edition. To keep LibVLC, download the LibVLC APK.
+
+## Source files
+
+[Windows 17.3 build source](https://github.com/pk72826143/wifidesk-releases/releases/download/windows-17.3/WiFiDesk-Windows-17.3-Source.zip) · [Windows installer source](https://github.com/pk72826143/wifidesk-releases/releases/download/windows-17.3/WiFiDesk-Windows-17.3-Installer-Source.zip) · [Android 11.2 recovered source](https://github.com/pk72826143/wifidesk-releases/releases/download/android-11.2/WiFiDesk-Android-11.2-Recovered-Source.zip)
+
+The Windows build uses recovered UI code. The original native core source is unavailable.
 
 ## In-app updates
 
