@@ -1,9 +1,9 @@
 {
   "app": "wifidesk",
   "windows": {
-    "version": "16.3",
-    "build": 163,
-    "url": "https://github.com/pk72826143/wifidesk-releases/releases/download/windows-16.3/WiFiDesk-Windows-16.3-Update.zip",
-    "sha256": "e920a7c5e533e1bd2e8dc5c8a7308115d9bfa4b6c0c7941361f6a2ead211aabf"
+    "version": "16.4",
+    "build": 164,
+    "url": "https://github.com/pk72826143/wifidesk-releases/releases/download/windows-16.4/WiFiDesk-Windows-16.4-Update.zip",
+    "sha256": "60d8f1f11a33c612099261e988e52df8ab71ff58f772554ebf4f1df97482eb0a"
   }
 }
